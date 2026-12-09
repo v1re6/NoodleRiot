@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noodle Riot</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="ui"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="stats"></div>
+
+<!-- Libraries -->
+<script src="vendor/matter.min.js"></script>
+<!-- Game rules: shared with the host server -->
+<script src="shared/core.js"></script>
+<script src="shared/skins.js"></script>
+<script src="shared/weapons.js"></script>
+<script src="shared/stages.js"></script>
+<script src="shared/sim.js"></script>
+<script src="shared/ai.js"></script>
+<script src="shared/match.js"></script>
+<script src="shared/codec.js"></script>
+<!-- Browser only -->
+<script src="client/input.js"></script>
+<script src="client/audio.js"></script>
+<script src="client/rig.js"></script>
+<script src="client/art.js"></script>
+<script src="client/fx.js"></script>
+<script src="client/render.js"></script>
+<script src="client/local.js"></script>
+<script src="client/net.js"></script>
+<script src="client/ui.js"></script>
+<script src="client/main.js"></script>
+</body>
+</html>
